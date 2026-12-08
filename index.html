@@ -148,7 +148,9 @@
             text-align: right;
         }
     </style>
-<link href="manifest.json" rel="manifest"/><link href="favicon.ico" rel="icon" type="image/x-icon"/></head>
+<link href="manifest.json" rel="manifest"/><link href="favicon.ico" rel="icon" type="image/x-icon"/><link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<meta name="theme-color" content="#007bff">
+</head>
 <body class="bg-gray-100 font-sans text-gray-900 min-h-screen flex flex-col">
 <header class="bg-gradient-to-r from-green-600 to-green-800 text-white p-4 shadow-md">
 <div class="container mx-auto flex justify-between items-center">
@@ -1735,5 +1737,6 @@
         document.addEventListener('DOMContentLoaded', initializeApp);
 
     </script>
+<script src="./pwa-register.js" defer></script>
 </body>
 </html>
